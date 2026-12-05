@@ -1,5 +1,9 @@
 ### Hi, I'm Gabriel 👋
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=635&lines=Software+Engineer+%C2%B7+.NET+%C2%B7+Python+%C2%B7+TypeScript;Building+games+and+products+with+AI+agents" alt="Software Engineer · .NET · Python · TypeScript" />
+</div>
+
 Software Engineer from Brazil with ~6 years of experience. Today I work on the backend with **C#/.NET, Python and TypeScript**, using messaging (**RabbitMQ, MassTransit**), **Redis** and **AWS**. I also have a full-stack background with React, Next.js and Three.js.
 
 Outside of work, I build my own products with a team of AI coding agents that I coordinate, and I share the process in public on [X](https://x.com/Bielss02).
@@ -19,4 +23,19 @@ Outside of work, I build my own products with a team of AI coding agents that I 
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
 </p>
 
+<div align="center">
+  <a href="https://github.com/Gabriel-Silva-7">
+    <img height="180" src="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/stats.svg" alt="Gabriel's GitHub stats" />
+    <img height="180" src="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/top-langs.svg" alt="Top languages" />
+  </a>
+</div>
+
 [X](https://x.com/Bielss02) · [LinkedIn](https://www.linkedin.com/in/gabriel-santos-da-silva-135b071b5/) · [Email](mailto:02.gabriel.ss@gmail.com)
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation of my GitHub contribution graph" src="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
