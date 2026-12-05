@@ -1,49 +1,22 @@
-## 👨‍💻 Sobre mim
-Sou desenvolvedor **Full Stack Pleno**, formado em **Engenharia da Computação**, com experiência em **desenvolvimento web e backend** utilizando **React, Angular, TypeScript, Java, .NET, Python e Node.js**, além de práticas de **cloud e infraestrutura** com **Docker, AWS (EC2, S3, RDS, Lambda), ELK** e **pipelines CI/CD**.  
+### Hi, I'm Gabriel 👋
 
-Ao longo da minha carreira, participei de projetos que vão desde **sistemas corporativos em larga escala** até **ferramentas internas de monitoramento e automação**, sempre buscando aplicar **boas práticas de desenvolvimento** com foco em **segurança, performance e experiência do usuário**.  
+Software Engineer from Brazil with ~6 years of experience. Today I work on the backend with **C#/.NET, Python and TypeScript**, using messaging (**RabbitMQ, MassTransit**), **Redis** and **AWS**. I also have a full-stack background with React, Next.js and Three.js.
 
----
+Outside of work, I build my own products with a team of AI coding agents that I coordinate, and I share the process in public on [X](https://x.com/Bielss02).
 
-## ⚙️ GitHub Analytics
-<div align="center">
-  <a href="https://github.com/Gabriel-Silva-7">
-    <img height="180" src="https://github-readme-stats-eight-ebon-i79dwaqf7a.vercel.app/api?username=Gabriel-Silva-7&show_icons=true&include_all_commits=true&theme=dracula" />
-    <img height="180" src="https://github-readme-stats-eight-ebon-i79dwaqf7a.vercel.app/api/top-langs/?username=Gabriel-Silva-7&layout=compact&langs_count=8&theme=dracula" />
-  </a>
-</div>
+- 🎮 Building **[Life Rush](https://github.com/Gabriel-Silva-7/life-rush)**, a browser life-sim game for Vibe Jam 2026
+- ☁️ AWS Certified Developer – Associate
+- 🎓 Postgraduate in .NET & Azure at FIAP
 
----
+<p>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
+  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+</p>
 
-## 🚀 Tecnologias e Ferramentas
-<div align="center" style="display: inline_block"><br>
-  <!-- Linguagens e frameworks -->
-  <img align="center" alt="JavaScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="TypeScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Angular" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg">
-  <img align="center" alt="Java" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="DotNet" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="NodeJS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  
-  <!-- Cloud e DevOps -->
-<img align="center" alt="AWS" height="30" width="40" src="https://raw.githubusercontent.com/github/explore/main/topics/aws/aws.png">
-  <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" alt="Linux" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-</div>
-
----
-
-## 🌐 Contato
-<div>
-  <a href="https://www.instagram.com/bielss02/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href = "mailto:02.gabriel.ss@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/gabriel-santos-da-silva-135b071b5/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</div>
+[X](https://x.com/Bielss02) · [LinkedIn](https://www.linkedin.com/in/gabriel-santos-da-silva-135b071b5/) · [Email](mailto:02.gabriel.ss@gmail.com)
