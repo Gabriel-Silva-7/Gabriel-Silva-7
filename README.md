@@ -8,7 +8,7 @@ Software Engineer from Brazil with ~6 years of experience. Today I work on the b
 
 Outside of work, I build my own products with a team of AI coding agents that I coordinate, and I share the process in public on [X](https://x.com/Bielss02).
 
-- 🎮 Building **[Life Rush](https://github.com/Gabriel-Silva-7/life-rush)**, a browser life-sim game for Vibe Jam 2026
+- 🎮 Building **[Life Rush](https://playliferush.com)**, a browser life-sim game for Vibe Jam 2026
 - ☁️ AWS Certified Developer – Associate
 - 🎓 Postgraduate in .NET & Azure at FIAP
 
