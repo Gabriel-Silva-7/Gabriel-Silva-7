@@ -24,15 +24,6 @@ Outside of work, I build my own products with a team of AI coding agents that I 
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
 </p>
 
-### Open source
-
-Recent pull requests I opened:
-
-- [serilog/serilog#2353](https://github.com/serilog/serilog/pull/2353): format DateOnly and TimeOnly like CompactJsonFormatter
-- [microsoft/aspire#23146](https://github.com/microsoft/aspire/pull/23146): let the aspire run launcher exit before aspire stop force-kills it
-- [pingdotgg/t3code#52732](https://github.com/pingdotgg/t3code/pull/52732): say when the WSL backend is blocked by policy
-- [agentes-chat/agentes-chat#2373](https://github.com/agentes-chat/agentes-chat/pull/2373): give each background task its own Claude Code session
-
 <div align="center">
   <a href="https://github.com/Gabriel-Silva-7">
     <img height="180" src="https://raw.githubusercontent.com/Gabriel-Silva-7/Gabriel-Silva-7/output/stats.svg" alt="Gabriel's GitHub stats" />
